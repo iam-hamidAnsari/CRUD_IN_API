@@ -24,6 +24,7 @@ namespace CRUD_IN_API.BLL
 
         public bool EditStd(Student std)
         {
+            string a = "HAmid";
             return _dal.EditStd(std);    
         }
 
